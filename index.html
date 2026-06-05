@@ -1,0 +1,3505 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <link rel="icon" type="image/png" href="logos.jpg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RIOS STEEL | Estructuras Metálicas y Drywall</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bd: #0a1628;
+      --bm: #0d2144;
+      --ba: #1565c0;
+      --bb: #1e88e5;
+      --bl: #42a5f5;
+      --metal: linear-gradient(135deg, #8d9ea7 0%, #c8d6dc 28%, #e8eef1 50%, #b8c8d0 72%, #7a9199 100%);
+      --ms: #b0bec5;
+      --ml: #cfd8dc;
+      --w: #fff;
+      --ow: #f4f6f9;
+      --lg: #e8edf2;
+      --td: #1a2332;
+      --tm: #455a64;
+      --tx: #78909c;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Barlow', sans-serif;
+      background: #fff;
+      color: var(--td);
+      overflow-x: hidden;
+    }
+
+    ::-webkit-scrollbar {
+      width: 5px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #f0f0f0;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--ba);
+      border-radius: 3px;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 900;
+      height: 68px;
+      padding: 0 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(10, 22, 40, .94);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(176, 190, 197, .1);
+      transition: all .3s;
+    }
+
+    nav.lnav {
+      background: rgba(255, 255, 255, .97);
+      border-bottom: 1px solid rgba(21, 101, 192, .1);
+    }
+
+    .nlogo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+
+    .nemblem {
+      flex-shrink: 0;
+      background: linear-gradient(135deg, #1565c0, #42a5f5, #8d9ea7);
+      gap: 10px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      /* 🔥 esto hace el círculo */
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+
+
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 15px;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+
+    .ntxt .n1 {
+      display: block;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 20px;
+      letter-spacing: 3px;
+      background: var(--metal);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    nav.lnav .ntxt .n1 {
+      background: linear-gradient(135deg, #1565c0, #0d2144);
+      -webkit-background-clip: text;
+      background-clip: text;
+    }
+
+    .ntxt .n2 {
+      font-size: 8px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--ms);
+    }
+
+    nav.lnav .ntxt .n2 {
+      color: var(--tx);
+    }
+
+    .nlinks {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nlinks a {
+      text-decoration: none;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, .78);
+      position: relative;
+      transition: color .3s;
+    }
+
+    nav.lnav .nlinks a {
+      color: var(--tm);
+    }
+
+    .nlinks a::after {
+      content: '';
+      position: absolute;
+      bottom: -3px;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--bb);
+      transform: scaleX(0);
+      transition: transform .3s;
+    }
+
+    .nlinks a:hover {
+      color: #fff;
+    }
+
+    nav.lnav .nlinks a:hover {
+      color: var(--ba);
+    }
+
+    .nlinks a:hover::after {
+      transform: scaleX(1);
+    }
+
+
+    .ncta {
+      background: var(--ba) !important;
+      color: #fff !important;
+      padding: 8px 20px;
+      clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%) !important;
+      transition: background .3s !important;
+    }
+
+    .ncta:hover {
+      background: var(--bb) !important;
+    }
+
+    .ncta::after {
+      display: none !important;
+    }
+
+    .hbg {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: default;
+    }
+
+    .hbg span {
+      width: 22px;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: .3s;
+    }
+
+    nav.lnav .hbg span {
+      background: var(--td);
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      background: linear-gradient(105deg, rgba(6, 15, 30, 0.92) 0%, rgba(6, 15, 30, 0.75) 35%, rgba(6, 15, 30, 0.35) 100%), url('portada.jpg');
+      background-size: cover;
+      background-position: center right;
+      /* padding-bottom: 50px; */
+    }
+
+    .hgrid {
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(176, 190, 197, .04) 1px, transparent 1px), linear-gradient(90deg, rgba(176, 190, 197, .04) 1px, transparent 1px);
+      background-size: 52px 52px;
+      animation: gs 20s linear infinite;
+    }
+
+    @keyframes gs {
+      0% {
+        transform: translate(0, 0);
+      }
+
+      100% {
+        transform: translate(52px, 52px);
+      }
+    }
+
+    .hglow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 65% 55% at 65% 50%, rgba(21, 101, 192, .2) 0%, transparent 65%);
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -100px;
+      left: 0;
+      right: 0;
+      height: 80px;
+      background: #fff;
+      clip-path: polygon(0 100%, 100% 0, 100% 100%);
+    }
+
+    .hcontent {
+      position: relative;
+      z-index: 2;
+      max-width: 640px;
+      padding-top: 68px;
+    }
+
+    .hbadge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: rgba(21, 101, 192, .15);
+      border: 1px solid rgba(21, 101, 192, .38);
+      padding: 5px 15px;
+      margin-bottom: 24px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--bl);
+      clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+      animation: fu .7s ease both;
+    }
+
+    .hbadge::before {
+      content: '';
+      width: 5px;
+      height: 5px;
+      background: var(--bl);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: .4;
+        transform: scale(1.7);
+      }
+    }
+
+    @keyframes fu {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(68px, 11vw, 124px);
+      line-height: .88;
+      letter-spacing: 4px;
+      animation: fu .7s .12s ease both;
+    }
+
+    .hero h1 .w1 {
+      display: block;
+      background: var(--metal);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero h1 .w2 {
+      display: block;
+      color: #fff;
+    }
+
+    .htag {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(14px, 2vw, 19px);
+      font-weight: 400;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--ms);
+      margin: 12px 0 8px;
+      animation: fu .7s .22s ease both;
+    }
+
+    .hslogan {
+      font-size: 14px;
+      font-style: italic;
+      color: rgba(255, 255, 255, .45);
+      margin-bottom: 28px;
+      animation: fu .7s .3s ease both;
+    }
+
+    .hbadges {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+      animation: fu .7s .38s ease both;
+    }
+
+    .hbi {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, .55);
+    }
+
+    .hbi::before {
+      content: '✦';
+      color: var(--bl);
+      font-size: 9px;
+    }
+
+    .hbtns {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      animation: fu .7s .46s ease both;
+    }
+
+    .bwa {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #25d366;
+      color: #fff;
+      padding: 14px 32px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      clip-path: polygon(12px 0%, 100% 0%, calc(100% - 12px) 100%, 0% 100%);
+      position: relative;
+      overflow: hidden;
+      transition: all .3s;
+    }
+
+    .bwa::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .15), transparent);
+      transform: translateX(-100%);
+      transition: .5s;
+    }
+
+    .bwa:hover::before {
+      transform: translateX(100%);
+    }
+
+    .bwa:hover {
+      background: #1db954;
+      transform: translateY(-2px);
+    }
+
+    .bout {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: transparent;
+      color: var(--ml);
+      padding: 13px 28px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 1px solid rgba(176, 190, 197, .28);
+      clip-path: polygon(12px 0%, 100% 0%, calc(100% - 12px) 100%, 0% 100%);
+      transition: all .3s;
+    }
+
+    .bout:hover {
+      border-color: rgba(176, 190, 197, .65);
+      color: #fff;
+    }
+
+    .hstats {
+      position: absolute;
+      right: 5%;
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      z-index: 2;
+      animation: fr .9s .5s ease both;
+    }
+
+    @keyframes fr {
+      from {
+        opacity: 0;
+        transform: translateY(-50%) translateX(28px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(-50%) translateX(0);
+      }
+    }
+
+    .hstat {
+      text-align: right;
+      border-right: 3px solid var(--ba);
+      padding-right: 16px;
+    }
+
+    .hsn {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 44px;
+      letter-spacing: 2px;
+      line-height: 1;
+      background: var(--metal);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hsl {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--tx);
+    }
+
+    .scr {
+      position: absolute;
+      bottom: 106px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      z-index: 2;
+    }
+
+    .scrl {
+      width: 1px;
+      height: 50px;
+      background: linear-gradient(to bottom, transparent, var(--ba));
+      animation: sa 2s ease-in-out infinite;
+    }
+
+    @keyframes sa {
+      0% {
+        transform: scaleY(0);
+        transform-origin: top;
+      }
+
+      50% {
+        transform: scaleY(1);
+        transform-origin: top;
+      }
+
+      51% {
+        transform: scaleY(1);
+        transform-origin: bottom;
+      }
+
+      100% {
+        transform: scaleY(0);
+        transform-origin: bottom;
+      }
+    }
+
+    .scr span {
+      font-size: 9px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--tx);
+    }
+
+    /* ─── SECTION COMMON ─── */
+    section {
+      padding: 92px 5%;
+    }
+
+    .ey {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .ey.d {
+      color: var(--bb);
+    }
+
+    .ey.d::before {
+      content: '';
+      width: 26px;
+      height: 1.5px;
+      background: var(--bb);
+    }
+
+    .ey.l {
+      color: var(--ba);
+    }
+
+    .ey.l::before {
+      content: '';
+      width: 26px;
+      height: 1.5px;
+      background: var(--ba);
+    }
+
+    .st {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(38px, 5.5vw, 64px);
+      letter-spacing: 3px;
+      line-height: .95;
+      margin-bottom: 16px;
+    }
+
+    .st.dk {
+      color: #fff;
+    }
+
+    .st.dk span {
+      background: var(--metal);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .st.lt {
+      color: var(--td);
+    }
+
+    .st.lt span {
+      color: var(--ba);
+    }
+
+    .sd {
+      font-size: 15px;
+      font-weight: 300;
+      line-height: 1.75;
+      max-width: 510px;
+    }
+
+    .sd.dk {
+      color: var(--ml);
+    }
+
+    .sd.lt {
+      color: var(--tm);
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(21, 101, 192, .22), rgba(176, 190, 197, .18), rgba(21, 101, 192, .22), transparent);
+    }
+
+    /* ─── QUIÉNES SOMOS (WHITE) ─── */
+    #quienes {
+      background: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #quienes::before {
+      content: '';
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(21, 101, 192, .06), transparent 70%);
+      pointer-events: none;
+    }
+
+    .qgrid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 68px;
+      align-items: center;
+    }
+
+    .qvis {
+      position: relative;
+    }
+
+    .qcard {
+      background: transparent;
+      border: none;
+      padding: 0;
+      position: relative;
+      overflow: visible;
+      box-shadow: none;
+    }
+
+    .qcard::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(45deg, rgba(176, 190, 197, .025) 0, rgba(176, 190, 197, .025) 2px, transparent 2px, transparent 14px);
+    }
+
+    .qcard-top {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--ba), var(--bl), var(--ms));
+    }
+
+    .qlogo {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 20px 0 10px;
+    }
+
+    .rsbox {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .rsemb {
+      width: 72px;
+      height: 72px;
+      background: linear-gradient(135deg, #1565c0 0%, #42a5f5 40%, #8d9ea7 70%, #e8eef1 100%);
+      clip-path: polygon(20% 0%, 100% 0%, 100% 80%, 80% 100%, 0% 100%, 0% 20%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 26px;
+      color: #fff;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, .4);
+    }
+
+    .rsn {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 32px;
+      letter-spacing: 5px;
+      background: var(--metal);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .rss {
+      font-size: 9px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--ms);
+    }
+
+    .rsm {
+      font-size: 11px;
+      font-style: italic;
+      color: rgba(255, 255, 255, .38);
+      margin-top: 6px;
+    }
+
+    .qbadge {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      z-index: 999;
+    }
+
+    .qbn {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 40px;
+      color: #fff;
+      line-height: 1;
+    }
+
+    .qbl {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, .65);
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .pill {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px;
+      background: var(--ow);
+      border-left: 3px solid var(--ba);
+      transition: all .3s;
+    }
+
+    .pill:hover {
+      background: rgba(21, 101, 192, .06);
+      transform: translateX(4px);
+    }
+
+    .pill-ico {
+      font-size: 20px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .pill h4 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--ba);
+      margin-bottom: 3px;
+    }
+
+    .pill p {
+      font-size: 12px;
+      font-weight: 300;
+      line-height: 1.5;
+      color: var(--tm);
+    }
+
+    /* ─── SERVICIOS (OFF-WHITE) ─── */
+    #servicios {
+      background: var(--ow);
+    }
+
+    .shead {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 52px;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .sgrid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+      gap: 3px;
+    }
+
+    .sc {
+      background: #fff;
+      padding: 40px 30px;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(21, 101, 192, .06);
+      transition: all .35s;
+      cursor: default;
+    }
+
+    .sc::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--ba), var(--bl));
+      transform: scaleX(0);
+      transition: transform .4s;
+      transform-origin: left;
+    }
+
+    .sc:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 44px rgba(21, 101, 192, .11);
+      border-color: transparent;
+    }
+
+    .sc:hover::before {
+      transform: scaleX(1);
+    }
+
+    .snum {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 56px;
+      color: rgba(21, 101, 192, .055);
+      line-height: 1;
+    }
+
+    .sico {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 22px;
+      background: rgba(21, 101, 192, .1);
+      border: 1px solid rgba(21, 101, 192, .18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+      transition: all .35s;
+    }
+
+    .sc:hover .sico {
+      background: var(--ba);
+      border-color: var(--ba);
+    }
+
+    .sc h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--td);
+      margin-bottom: 9px;
+      transition: color .3s;
+    }
+
+    .sc:hover h3 {
+      color: var(--ba);
+    }
+
+    .sc p {
+      font-size: 13px;
+      font-weight: 300;
+      line-height: 1.7;
+      color: var(--tm);
+    }
+
+    .smore {
+      display: inline-block;
+      margin-top: 16px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--ba);
+      opacity: 0;
+      transform: translateY(7px);
+      transition: all .3s;
+    }
+
+    .sc:hover .smore {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ─── PROYECTOS (DARK) ─── */
+    #proyectos {
+      background: var(--bd);
+    }
+
+    .ghead {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .gcats {
+      display: flex;
+      justify-content: center;
+      gap: 4px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+
+    .gcat {
+      padding: 7px 20px;
+      background: rgba(255, 255, 255, .05);
+      border: 1px solid rgba(176, 190, 197, .1);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--ms);
+      cursor: default;
+      transition: all .3s;
+      clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+    }
+
+    .gcat.active,
+    .gcat:hover {
+      background: var(--ba);
+      border-color: var(--ba);
+      color: #fff;
+    }
+
+    .gmosaic {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      grid-template-rows: 230px 230px;
+      gap: 4px;
+    }
+
+    /* 3-column equal layout when a category filter is active */
+    .gmosaic.gm-cat {
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: 380px;
+    }
+
+    .gmosaic.gm-cat .gitem {
+      grid-column: auto !important;
+      grid-row: auto !important;
+      height: 380px !important;
+    }
+
+    .gm {
+      position: relative;
+      overflow: hidden;
+      cursor: default;
+    }
+
+    .gm:nth-child(1) {
+      grid-column: 1/5;
+      grid-row: 1/2;
+    }
+
+    .gm:nth-child(2) {
+      grid-column: 5/9;
+      grid-row: 1/3;
+    }
+
+    .gm:nth-child(3) {
+      grid-column: 9/13;
+      grid-row: 1/2;
+    }
+
+    .gm:nth-child(4) {
+      grid-column: 1/5;
+      grid-row: 2/3;
+    }
+
+    .gm:nth-child(5) {
+      grid-column: 9/13;
+      grid-row: 2/3;
+    }
+
+    .gbg {
+      position: absolute;
+      inset: 0;
+      transition: transform .55s cubic-bezier(.4, 0, .2, 1);
+    }
+
+    .gm:hover .gbg {
+      transform: scale(1.06);
+    }
+
+    .g1 {
+      background: linear-gradient(135deg, #0a1628, #1a3a5e, #0d2144);
+    }
+
+    .g1::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(0deg, rgba(176, 190, 197, .06) 0, rgba(176, 190, 197, .06) 2px, transparent 2px, transparent 34px), repeating-linear-gradient(90deg, rgba(176, 190, 197, .06) 0, rgba(176, 190, 197, .06) 2px, transparent 2px, transparent 58px);
+    }
+
+    .g2 {
+      background: linear-gradient(160deg, #0d2144, #1565c0, #0a1628);
+    }
+
+    .g2::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(45deg, rgba(255, 255, 255, .03) 0, rgba(255, 255, 255, .03) 2px, transparent 2px, transparent 16px);
+    }
+
+    .g3 {
+      background: linear-gradient(200deg, #152a40, #1a3a5e, #0a1628);
+    }
+
+    .g3::after {
+      content: '';
+      position: absolute;
+      top: 12%;
+      left: 8%;
+      right: 8%;
+      bottom: 6%;
+      border: 2px solid rgba(176, 190, 197, .16);
+      border-top: none;
+    }
+
+    .g4 {
+      background: linear-gradient(135deg, #0a1628, #0d2144);
+    }
+
+    .g4::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(90deg, transparent, transparent 15px, rgba(176, 190, 197, .05) 15px, rgba(176, 190, 197, .05) 17px);
+    }
+
+    .g5 {
+      background: linear-gradient(315deg, #0a1628, #1a3a5e, #0a1628);
+    }
+
+    .g5::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(0deg, transparent, transparent 22px, rgba(176, 190, 197, .05) 22px, rgba(176, 190, 197, .05) 24px);
+    }
+
+    .gcenter {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: .15;
+      font-size: 58px;
+    }
+
+    .gov {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(10, 22, 40, .94), rgba(10, 22, 40, .25) 50%, transparent);
+      opacity: 0;
+      transition: opacity .4s;
+      z-index: 2;
+      display: flex;
+      align-items: flex-end;
+      padding: 22px;
+    }
+
+    .gm:hover .gov {
+      opacity: 1;
+    }
+
+    .goc h4 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .goc p {
+      font-size: 12px;
+      color: var(--ms);
+      margin-top: 3px;
+    }
+
+    .glbl {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      z-index: 1;
+      background: rgba(10, 22, 40, .8);
+      border-left: 2px solid var(--ba);
+      padding: 5px 11px;
+    }
+
+    .glbl span {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--ml);
+    }
+
+    /* ─── PROCESO (WHITE) ─── */
+    #proceso {
+      background: #fff;
+      position: relative;
+    }
+
+    #proceso::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--ba), var(--bl), var(--ms), var(--ba));
+    }
+
+    .phead {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .prow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      position: relative;
+    }
+
+    .prow::before {
+      content: '';
+      position: absolute;
+      top: 34px;
+      left: calc(12.5% + 6px);
+      right: calc(12.5% + 6px);
+      height: 1px;
+      background: linear-gradient(90deg, var(--ba), rgba(21, 101, 192, .18));
+    }
+
+    .ps {
+      padding: 0 18px 40px;
+      text-align: center;
+    }
+
+    .pnr {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 22px;
+      background: #fff;
+      border: 2px solid var(--lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+      clip-path: polygon(12px 0%, 100% 0%, calc(100% - 12px) 100%, 0% 100%);
+      transition: all .3s;
+      box-shadow: 0 4px 16px rgba(21, 101, 192, .07);
+    }
+
+    .ps:hover .pnr {
+      background: var(--ba);
+      border-color: var(--ba);
+    }
+
+    .pn {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 26px;
+      letter-spacing: 2px;
+      color: var(--ba);
+      transition: color .3s;
+    }
+
+    .ps:hover .pn {
+      color: #fff;
+    }
+
+    .ps h4 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--td);
+      margin-bottom: 7px;
+    }
+
+    .ps p {
+      font-size: 13px;
+      font-weight: 300;
+      line-height: 1.6;
+      color: var(--tm);
+    }
+
+    /* ─── POR QUÉ (BLUE MID) ─── */
+    #porque {
+      background: var(--bm);
+    }
+
+    .pgrid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 68px;
+      align-items: center;
+    }
+
+    .pitems {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .pi {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px 22px;
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid rgba(176, 190, 197, .06);
+      transition: all .3s;
+    }
+
+    .pi:hover {
+      background: rgba(21, 101, 192, .12);
+      border-color: rgba(21, 101, 192, .32);
+      transform: translateX(5px);
+    }
+
+    .piico {
+      width: 46px;
+      height: 46px;
+      flex-shrink: 0;
+      background: rgba(21, 101, 192, .18);
+      border: 1px solid rgba(21, 101, 192, .32);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 19px;
+      clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+      transition: all .3s;
+    }
+
+    .pi:hover .piico {
+      background: var(--ba);
+      border-color: var(--ba);
+    }
+
+    .pi h4 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #fff;
+      margin-bottom: 3px;
+    }
+
+    .pi p {
+      font-size: 13px;
+      font-weight: 300;
+      line-height: 1.6;
+      color: var(--ms);
+    }
+
+    .pvis {
+      position: relative;
+      height: 460px;
+    }
+
+    .pvm {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 76%;
+      height: 76%;
+      background: linear-gradient(135deg, #0a1628, #1a3a5e);
+      border: 1px solid rgba(176, 190, 197, .08);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .pvm::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(45deg, rgba(176, 190, 197, .022) 0, rgba(176, 190, 197, .022) 2px, transparent 2px, transparent 13px);
+    }
+
+    .pvmn {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 104px;
+      line-height: 1;
+      background: var(--metal);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      position: relative;
+      z-index: 1;
+    }
+
+    .pvml {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--ms);
+      position: relative;
+      z-index: 1;
+    }
+
+    .pva {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 50%;
+      height: 44%;
+      background: var(--ba);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 22px;
+      overflow: hidden;
+    }
+
+    .pva::before {
+      content: '';
+      position: absolute;
+      top: -28px;
+      right: -28px;
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .07);
+    }
+
+    .pvan {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 52px;
+      color: #fff;
+      line-height: 1;
+    }
+
+    .pval {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, .65);
+    }
+
+    .pvt {
+      position: absolute;
+      top: 20%;
+      right: -12px;
+      background: var(--bd);
+      border: 1px solid var(--bb);
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .pvt-i {
+      font-size: 17px;
+    }
+
+    .pvt-t {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--ml);
+    }
+
+    /* ─── CLIENTES (OFF-WHITE) ─── */
+    #clientes {
+      background: var(--ow);
+    }
+
+    .chead {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .tw {
+      overflow: hidden;
+      position: relative;
+      padding: 6px 0;
+    }
+
+    .tw::before,
+    .tw::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 140px;
+      z-index: 2;
+    }
+
+    .tw::before {
+      left: 0;
+      background: linear-gradient(to right, var(--ow), transparent);
+    }
+
+    .tw::after {
+      right: 0;
+      background: linear-gradient(to left, var(--ow), transparent);
+    }
+
+    .tt {
+      display: flex;
+      animation: ta 28s linear infinite;
+      width: max-content;
+    }
+
+    @keyframes ta {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .tw:hover .tt {
+      animation-play-state: paused;
+    }
+
+    .cc {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      padding: 15px 32px;
+      border-left: 1px solid rgba(21, 101, 192, .1);
+      white-space: nowrap;
+    }
+
+    .cci {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, var(--ba), var(--bl));
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 12px;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .ccn {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--td);
+    }
+
+    .ccs {
+      font-size: 11px;
+      color: var(--tx);
+    }
+
+    /* ─── CONTACTO (WHITE) ─── */
+    #contacto {
+      background: #fff;
+    }
+
+    .ctop {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .cgrid {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 68px;
+      align-items: start;
+    }
+
+    .citems {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-top: 8px;
+    }
+
+    .ciitem {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .ciico {
+      width: 48px;
+      height: 48px;
+      background: rgba(21, 101, 192, .09);
+      border: 1px solid rgba(21, 101, 192, .18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+      clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+      transition: all .3s;
+    }
+
+    .ciitem:hover .ciico {
+      background: var(--ba);
+      border-color: var(--ba);
+    }
+
+    .cilbl {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--tx);
+      margin-bottom: 3px;
+    }
+
+    .cival {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--td);
+    }
+
+    .cival a {
+      color: var(--td);
+      text-decoration: none;
+      transition: color .3s;
+    }
+
+    .cival a:hover {
+      color: var(--ba);
+    }
+
+    .cinote {
+      font-size: 12px;
+      color: var(--tx);
+      margin-top: 2px;
+    }
+
+    .socrow {
+      margin-top: 6px;
+    }
+
+    .socttl {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--tx);
+      margin-bottom: 12px;
+    }
+
+    .socicons {
+      display: flex;
+      gap: 9px;
+    }
+
+    .soci {
+      width: 44px;
+      height: 44px;
+      background: #fff;
+      border: 1.5px solid var(--lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 17px;
+      clip-path: polygon(7px 0%, 100% 0%, calc(100% - 7px) 100%, 0% 100%);
+      transition: all .3s;
+    }
+
+    .soci:hover {
+      background: var(--ba);
+      border-color: var(--ba);
+      transform: translateY(-3px);
+    }
+
+    .wabig {
+      margin-top: 28px;
+    }
+
+    .wabtn {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      background: #25d366;
+      color: #fff;
+      padding: 16px 36px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      clip-path: polygon(13px 0%, 100% 0%, calc(100% - 13px) 100%, 0% 100%);
+      position: relative;
+      overflow: hidden;
+      transition: all .3s;
+    }
+
+    .wabtn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .15), transparent);
+      transform: translateX(-100%);
+      transition: .5s;
+    }
+
+    .wabtn:hover::before {
+      transform: translateX(100%);
+    }
+
+    .wabtn:hover {
+      background: #1db954;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(37, 211, 102, .32);
+    }
+
+    .waico {
+      font-size: 21px;
+      animation: bnc 2s ease-in-out infinite;
+    }
+
+    @keyframes bnc {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.18);
+      }
+    }
+
+    .mapwrap {
+      background: var(--ow);
+      border: 1px solid var(--lg);
+      overflow: hidden;
+    }
+
+    .mapwrap iframe {
+      width: 100%;
+      height: 400px;
+      border: 0;
+      filter: grayscale(35%) contrast(1.05);
+    }
+
+    .mapbar {
+      background: #fff;
+      border-top: 1px solid var(--lg);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .mpin {
+      width: 34px;
+      height: 34px;
+      background: var(--ba);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    .madr strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--td);
+      margin-bottom: 1px;
+    }
+
+    .madr span {
+      font-size: 12px;
+      color: var(--tx);
+    }
+
+    /* ─── CTA STRIP (BLUE) ─── */
+    #ctastrip {
+      background: var(--ba);
+      padding: 60px 5%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #ctastrip::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(45deg, rgba(255, 255, 255, .03) 0, rgba(255, 255, 255, .03) 2px, transparent 2px, transparent 15px);
+    }
+
+    .ctai {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .ctat h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(30px, 5vw, 54px);
+      letter-spacing: 3px;
+      color: #fff;
+    }
+
+    .ctat p {
+      font-size: 15px;
+      font-weight: 300;
+      color: rgba(255, 255, 255, .72);
+      margin-top: 5px;
+    }
+
+    .ctabtns {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .bwhi {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: #fff;
+      color: var(--ba);
+      padding: 14px 32px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      clip-path: polygon(12px 0%, 100% 0%, calc(100% - 12px) 100%, 0% 100%);
+      transition: all .3s;
+    }
+
+    .bwhi:hover {
+      background: var(--bd);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .bwho {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: transparent;
+      color: #fff;
+      padding: 13px 28px;
+      border: 2px solid rgba(255, 255, 255, .38);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      clip-path: polygon(12px 0%, 100% 0%, calc(100% - 12px) 100%, 0% 100%);
+      transition: all .3s;
+    }
+
+    .bwho:hover {
+      background: rgba(255, 255, 255, .1);
+      border-color: rgba(255, 255, 255, .7);
+    }
+
+    /* ─── FOOTER (DARK) ─── */
+    footer {
+      background: #060f1e;
+      padding: 56px 5% 26px;
+      border-top: 1px solid rgba(176, 190, 197, .05);
+    }
+
+    .fcols {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 44px;
+      margin-bottom: 44px;
+    }
+
+    .fbrand {}
+
+    .fblogo {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      text-decoration: none;
+      margin-bottom: 14px;
+    }
+
+    .fbe {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, #1565c0, #42a5f5, #8d9ea7);
+      clip-path: polygon(20% 0%, 100% 0%, 100% 80%, 80% 100%, 0% 100%, 0% 20%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 13px;
+      color: #fff;
+    }
+
+    .fbn span {
+      display: block;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 17px;
+      letter-spacing: 3px;
+      background: var(--metal);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .fbn small {
+      font-size: 7.5px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--tx);
+    }
+
+    .fbrand p {
+      font-size: 12px;
+      font-weight: 300;
+      line-height: 1.7;
+      color: var(--tx);
+      max-width: 240px;
+      margin-bottom: 14px;
+    }
+
+    .fbrand em {
+      font-size: 11px;
+      font-style: italic;
+      color: rgba(176, 190, 197, .3);
+      display: block;
+      margin-top: -8px;
+      margin-bottom: 14px;
+    }
+
+    .fsocs {
+      display: flex;
+      gap: 7px;
+    }
+
+    .fsl {
+      width: 32px;
+      height: 32px;
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid rgba(176, 190, 197, .1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 13px;
+      clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
+      transition: all .3s;
+    }
+
+    .fsl:hover {
+      background: var(--ba);
+      border-color: var(--ba);
+    }
+
+    .fcol h5 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--ms);
+      margin-bottom: 16px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid rgba(176, 190, 197, .07);
+    }
+
+    .fcol ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .fcol ul li a {
+      text-decoration: none;
+      font-size: 12px;
+      color: var(--tx);
+      transition: color .3s;
+    }
+
+    .fcol ul li a:hover {
+      color: var(--ml);
+    }
+
+    .fbot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 22px;
+      border-top: 1px solid rgba(176, 190, 197, .05);
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .fbot p {
+      font-size: 11px;
+      color: var(--tx);
+    }
+
+    .fslogan {
+      font-size: 10px;
+      font-family: 'Barlow Condensed', sans-serif;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(176, 190, 197, .25);
+    }
+
+    /* ─── FLOAT WA ─── */
+    .fwa {
+      position: fixed;
+      bottom: 26px;
+      right: 26px;
+      z-index: 800;
+      width: 56px;
+      height: 56px;
+      background: #25d366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      text-decoration: none;
+      box-shadow: 0 6px 22px rgba(37, 211, 102, .42);
+      animation: fwap 3s ease-in-out infinite;
+      transition: transform .3s;
+    }
+
+    .fwa:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes fwap {
+
+      0%,
+      100% {
+        box-shadow: 0 6px 22px rgba(37, 211, 102, .42);
+      }
+
+      50% {
+        box-shadow: 0 6px 34px rgba(37, 211, 102, .65), 0 0 0 9px rgba(37, 211, 102, .09);
+      }
+    }
+
+    .fwat {
+      position: absolute;
+      right: 64px;
+      background: var(--bd);
+      border: 1px solid rgba(176, 190, 197, .12);
+      padding: 6px 13px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      color: var(--ml);
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateX(7px);
+      transition: all .3s;
+      pointer-events: none;
+      border-radius: 2px;
+    }
+
+    .fwa:hover .fwat {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    /* ─── REVEAL ─── */
+    .rv {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+
+    .rv.on {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .d1 {
+      transition-delay: .08s;
+    }
+
+    .d2 {
+      transition-delay: .16s;
+    }
+
+    .d3 {
+      transition-delay: .24s;
+    }
+
+    .d4 {
+      transition-delay: .32s;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media(max-width:1050px) {
+
+      .qgrid,
+      .pgrid,
+      .cgrid {
+        grid-template-columns: 1fr;
+      }
+
+      .qvis,
+      .pvis {
+        display: none;
+      }
+
+      .fcols {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hstats {
+        display: none;
+      }
+
+      .gmosaic {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+      }
+
+      .gm {
+        grid-column: auto !important;
+        grid-row: auto !important;
+        height: 190px;
+      }
+    }
+
+    @media(max-width:760px) {
+      .nlinks {
+        display: none;
+      }
+
+      .hbg {
+        display: flex;
+      }
+
+      section {
+        padding: 68px 5%;
+      }
+
+      .prow {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .prow::before {
+        display: none;
+      }
+
+      .fcols {
+        grid-template-columns: 1fr;
+      }
+
+      .ctai {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .pillars {
+        grid-template-columns: 1fr;
+      }
+
+
+
+    }
+
+    /* ═══════════════════════════════════════════
+       ANIMACIONES FUTURISTAS — RIOS STEEL
+    ═══════════════════════════════════════════ */
+
+    /* — Cursor personalizado — */
+    @media(min-width:761px) {
+      body {
+        cursor: default;
+      }
+    }
+
+    #cur {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 99999;
+      pointer-events: none;
+      width: 8px;
+      height: 8px;
+      background: var(--ba);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      transition: width .2s, height .2s, background .2s;
+      mix-blend-mode: difference;
+    }
+
+    #cur.big {
+      width: 40px;
+      height: 40px;
+      background: rgba(21, 101, 192, .25);
+    }
+
+    #curRing {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 99998;
+      pointer-events: none;
+      width: 30px;
+      height: 30px;
+      border: 1.5px solid rgba(66, 165, 245, .55);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    @media(max-width:760px) {
+
+      #cur,
+      #curRing {
+        display: none;
+      }
+    }
+
+    /* — Esquinas HUD en tarjetas de servicio — */
+    .hud-tl,
+    .hud-tr,
+    .hud-bl,
+    .hud-br {
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      opacity: 0;
+      transition: opacity .3s;
+    }
+
+    .sc:hover .hud-tl,
+    .sc:hover .hud-tr,
+    .sc:hover .hud-bl,
+    .sc:hover .hud-br {
+      opacity: 1;
+    }
+
+    .hud-tl {
+      top: 9px;
+      left: 9px;
+      border-top: 2px solid var(--bl);
+      border-left: 2px solid var(--bl);
+    }
+
+    .hud-tr {
+      top: 9px;
+      right: 9px;
+      border-top: 2px solid var(--bl);
+      border-right: 2px solid var(--bl);
+    }
+
+    .hud-bl {
+      bottom: 9px;
+      left: 9px;
+      border-bottom: 2px solid var(--bl);
+      border-left: 2px solid var(--bl);
+    }
+
+    .hud-br {
+      bottom: 9px;
+      right: 9px;
+      border-bottom: 2px solid var(--bl);
+      border-right: 2px solid var(--bl);
+    }
+
+    /* — Barrido de luz (scan) al hover en servicio — */
+    .sc::after {
+      content: '';
+      position: absolute;
+      top: -100%;
+      left: -80%;
+      width: 45%;
+      height: 300%;
+      background: linear-gradient(105deg, transparent 20%, rgba(66, 165, 245, .15) 50%, transparent 80%);
+      transform: skewX(-15deg);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .sc:hover::after {
+      animation: scanSweep .55s ease forwards;
+    }
+
+    @keyframes scanSweep {
+      0% {
+        left: -80%;
+        opacity: 1;
+      }
+
+      100% {
+        left: 140%;
+        opacity: 1;
+      }
+    }
+
+    /* — Chispas en el hero — */
+    .sparks-wrap {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .spark {
+      position: absolute;
+      bottom: 0;
+      width: 2px;
+      height: 2px;
+      border-radius: 50%;
+      opacity: 0;
+      animation: sparkRise var(--d, 6s) var(--dl, 0s) linear infinite;
+    }
+
+    .spark.or {
+      background: #ffa726;
+      box-shadow: 0 0 5px #ffa726;
+    }
+
+    .spark.bl {
+      background: var(--bl);
+      box-shadow: 0 0 5px var(--bl);
+    }
+
+    .spark.wh {
+      background: #fff;
+      box-shadow: 0 0 3px #fff;
+    }
+
+    @keyframes sparkRise {
+      0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 0;
+      }
+
+      5% {
+        opacity: 1;
+      }
+
+      85% {
+        opacity: .6;
+      }
+
+      100% {
+        transform: translate(var(--dr, 15px), -95vh) scale(.2);
+        opacity: 0;
+      }
+    }
+
+    /* — Línea de soldadura que viaja por el hero — */
+    .weld-line {
+      position: absolute;
+      bottom: 82px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--bl) 40%, #fff 50%, var(--bl) 60%, transparent);
+      background-size: 250% 100%;
+      animation: weldMove 3s linear infinite;
+      opacity: .3;
+      z-index: 1;
+    }
+
+    @keyframes weldMove {
+      0% {
+        background-position: 200% 0;
+      }
+
+      100% {
+        background-position: -200% 0;
+      }
+    }
+
+    /* — Datos HUD parpadeantes en el hero — */
+    .hud-data {
+      position: absolute;
+      z-index: 3;
+      font-family: 'Barlow Condensed', monospace;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: rgba(66, 165, 245, .4);
+      animation: hudPulse 5s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .hud-data.hd1 {
+      top: 16%;
+      left: 5%;
+    }
+
+    .hud-data.hd2 {
+      bottom: 18%;
+      left: 5%;
+    }
+
+    .hud-data.hd3 {
+      top: 28%;
+      right: 5%;
+      text-align: right;
+    }
+
+    @keyframes hudPulse {
+
+      0%,
+      100% {
+        opacity: .35;
+      }
+
+      48% {
+        opacity: .35;
+      }
+
+      50% {
+        opacity: .9;
+      }
+
+      52% {
+        opacity: .35;
+      }
+    }
+
+    /* — Glitch en título "RIOS" — */
+    @keyframes glitch {
+
+      0%,
+      93%,
+      100% {
+        clip-path: none;
+        transform: none;
+      }
+
+      94% {
+        clip-path: polygon(0 18%, 100% 18%, 100% 38%, 0 38%);
+        transform: translateX(-4px);
+      }
+
+      95% {
+        clip-path: polygon(0 58%, 100% 58%, 100% 76%, 0 76%);
+        transform: translateX(4px);
+      }
+
+      96% {
+        clip-path: none;
+        transform: none;
+      }
+
+      97% {
+        clip-path: polygon(0 8%, 100% 8%, 100% 28%, 0 28%);
+        transform: translateX(-2px);
+      }
+
+      99% {
+        clip-path: none;
+      }
+    }
+
+    .hero h1 .w1 {
+      animation: fu .7s ease both, glitch 9s 2s ease-in-out infinite;
+    }
+
+    /* — Shimmer metálico en números del hero — */
+    .hsn {
+      background-size: 250% 100% !important;
+      animation: metalShimmer 3.5s ease-in-out infinite !important;
+    }
+
+    @keyframes metalShimmer {
+      0% {
+        background-position: 200% center;
+      }
+
+      100% {
+        background-position: -200% center;
+      }
+    }
+
+    /* — Borde "metal fundido" animado sobre la sección clientes — */
+    #clientes {
+      position: relative;
+    }
+
+    #clientes::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      z-index: 2;
+      background: linear-gradient(90deg,
+          #1565c0, #42a5f5, #e8eef1, #ffa726, #ff7043, #ffa726, #e8eef1, #42a5f5, #1565c0);
+      background-size: 300% 100%;
+      animation: molten 3.5s linear infinite;
+    }
+
+    @keyframes molten {
+      0% {
+        background-position: 0% 0;
+      }
+
+      100% {
+        background-position: 300% 0;
+      }
+    }
+
+    /* — Cuadrícula de circuito en sección "Por qué" — */
+    #porque {
+      position: relative;
+      overflow: hidden;
+    }
+
+    #porque::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 35%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        linear-gradient(rgba(21, 101, 192, .06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(21, 101, 192, .06) 1px, transparent 1px);
+      background-size: 26px 26px;
+      animation: circDrift 10s linear infinite;
+    }
+
+    @keyframes circDrift {
+      0% {
+        transform: translateY(0);
+      }
+
+      100% {
+        transform: translateY(26px);
+      }
+    }
+
+    /* — Cursor tipo terminal en proceso al hover — */
+    .ps:hover h4::after {
+      content: '_';
+      color: var(--ba);
+      animation: blink .7s step-end infinite;
+      margin-left: 2px;
+    }
+
+    @keyframes blink {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0;
+      }
+    }
+
+    /* — Pulso doble en botón WA flotante — */
+    .fwa::before {
+      content: '';
+      position: absolute;
+      inset: -8px;
+      border-radius: 50%;
+      border: 2px solid rgba(37, 211, 102, .45);
+      animation: waRing 2.2s ease-out infinite;
+    }
+
+    @keyframes waRing {
+      0% {
+        transform: scale(.8);
+        opacity: .9;
+      }
+
+      100% {
+        transform: scale(1.7);
+        opacity: 0;
+      }
+    }
+
+    /* — Línea laser que recorre el nav al scrollear — */
+    nav::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--ba), var(--bl), #fff, var(--bl), var(--ba));
+      transition: width .4s ease;
+    }
+
+    nav.lnav::after {
+      width: 100%;
+    }
+
+    .ico-svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      display: inline-block;
+      vertical-align: middle;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Cursores personalizados -->
+  <div id="cur"></div>
+  <div id="curRing"></div>
+
+  <!-- FLOAT WA -->
+  <a href="https://wa.me/51979301131?text=Hola%20RIOS%20STEEL%2C%20me%20interesa%20una%20cotización" target="_blank"
+    class="fwa">
+    <svg class="ico-svg" viewBox="0 0 24 24">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+    </svg><span class="fwat">Cotizar ahora</span>
+  </a>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a href="#inicio" class="nlogo">
+      <div class="nemblem"> <img src="logos.jpg" alt="Logo Rios Steel" width="60"> </div>
+      <div class="ntxt">
+        <span class="n1">RIOS STEEL</span>
+        <span class="n2">Estructuras Metálicas &amp; Drywall</span>
+      </div>
+    </a>
+    <ul class="nlinks" id="navlinks">
+      <li><a href="#quienes">Nosotros</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#clientes">Clientes</a></li>
+      <li><a href="#contacto" class="ncta">Cotizar</a></li>
+    </ul>
+    <div class="hbg" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="hgrid"></div>
+    <div class="hglow"></div>
+    <!-- Chispas de soldadura -->
+    <div class="sparks-wrap" id="sparksWrap"></div>
+    <!-- Línea de arco eléctrico -->
+    <div class="weld-line"></div>
+    <!-- Datos HUD tipo panel de control -->
+    <div class="hud-data hd1">SYS.LOAD — 98.4% ▮</div>
+    <div class="hud-data hd2">EST.2014 · VES · LIMA · PE</div>
+    <div class="hud-data hd3">ACERO_A36 · ISO_9001 ///</div>
+    <div class="hcontent">
+      <div class="hbadge">⬡ Villa El Salvador · Lima, Perú</div>
+      <h1><span class="w1">RIOS</span><span class="w2">STEEL</span></h1>
+      <p class="htag">Estructuras Metálicas &amp; Drywall</p>
+      <p class="hslogan">Tus ideas, en acero y estilo.</p>
+      <div class="hbadges">
+        <span class="hbi">Calidad</span>
+        <span class="hbi">Seguridad</span>
+        <span class="hbi">Puntualidad</span>
+      </div>
+      <div class="hbtns">
+        <a href="https://wa.me/51979301131?text=Hola%20RIOS%20STEEL%2C%20me%20interesa%20una%20cotización"
+          target="_blank" class="bwa">
+          <span style="animation:bnc 2s infinite;display:inline-block"><svg class="ico-svg" viewBox="0 0 24 24">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg></span> Cotizar por WhatsApp
+        </a>
+        <a href="#servicios" class="bout">Ver Servicios →</a>
+      </div>
+    </div>
+    <div class="hstats">
+      <div class="hstat">
+        <div class="hsn">+300</div>
+        <div class="hsl">Proyectos<br>Realizados</div>
+      </div>
+      <div class="hstat">
+        <div class="hsn">+40</div>
+        <div class="hsl">Empresas<br>Atendidas</div>
+      </div>
+      <div class="hstat">
+        <div class="hsn">+10</div>
+        <div class="hsl">Años de<br>Experiencia</div>
+      </div>
+    </div>
+    <div class="scr">
+      <div class="scrl"></div><span>Descubrir</span>
+    </div>
+  </section>
+
+
+
+  <div class="divider"></div>
+
+  <!-- QUIÉNES SOMOS -->
+  <section id="quienes">
+    <div class="qgrid">
+      <div class="qvis rv">
+        <div class="qcard" style="padding:0;overflow:hidden;min-height:320px;">
+          <div class="qcard-top"></div>
+          <img src="logos.jpg" alt="Proyecto Rios Steel"
+            style="width:100%;height:100%;min-height:320px;object-fit:cover;display:block;position:relative;z-index:1;">
+        </div>
+        <div class="qbadge">
+          <div class="qbn">10+</div>
+          <div class="qbl">Años de<br>Experiencia</div>
+        </div>
+      </div>
+      <div>
+        <div class="ey l rv">01 — Quiénes Somos</div>
+        <h2 class="st lt rv d1">SOBRE <span>RIOS STEEL</span></h2>
+        <p class="sd lt rv d2">RIOS STEEL es una empresa especializada en <strong>estructuras metálicas, drywall, diseño
+            de interiores y fabricación de muebles</strong> con diseño personalizado.</p>
+        <p class="sd lt rv d2" style="margin-top:13px;">Combinamos ingeniería, funcionalidad y diseño para ofrecer
+          soluciones seguras, modernas y duraderas. <em>Diseñamos, fabricamos y construimos soluciones que transforman
+            espacios.</em></p>
+        <div class="pillars rv d3">
+          <div class="pill">
+            <div class="pill-ico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg></div>
+            <div>
+              <h4>Calidad</h4>
+              <p>Garantizamos acabados de alta calidad en cada trabajo.</p>
+            </div>
+          </div>
+          <div class="pill">
+            <div class="pill-ico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg></div>
+            <div>
+              <h4>Experiencia</h4>
+              <p>Profesionales con amplia trayectoria en el sector.</p>
+            </div>
+          </div>
+          <div class="pill">
+            <div class="pill-ico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
+                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
+              </svg></div>
+            <div>
+              <h4>Diseño</h4>
+              <p>Soluciones personalizadas a tu medida y estilo.</p>
+            </div>
+          </div>
+          <div class="pill">
+            <div class="pill-ico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <path
+                  d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z" />
+                <path d="M8 12l2 2 4-4" />
+              </svg></div>
+            <div>
+              <h4>Compromiso</h4>
+              <p>Cumplimos tiempos y todo lo que prometemos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" style="background:var(--ow)">
+    <div class="shead">
+      <div>
+        <div class="ey l rv">02 — Especialidades</div>
+        <h2 class="st lt rv d1">NUESTROS <span>SERVICIOS</span></h2>
+      </div>
+      <p class="sd lt rv d2">Soluciones integrales adaptadas a cada proyecto con los más altos estándares de calidad.
+      </p>
+    </div>
+    <div class="sgrid">
+
+      <a class="sc rv"
+        href="https://wa.me/51979301131?text=Hola%20RIOS%20STEEL%2C%20me%20interesa%20cotizar%20el%20servicio%20de%20*Estructuras%20Met%C3%A1licas*%20para%20mi%20proyecto.%20%C2%BFPodr%C3%ADan%20asesorarme%3F"
+        target="_blank" style="text-decoration:none;color:inherit;display:block;">
+        <span class="hud-tl"></span><span class="hud-tr"></span><span class="hud-bl"></span><span class="hud-br"></span>
+        <div class="snum">01</div>
+        <div class="sico"><svg class="ico-svg" viewBox="0 0 24 24">
+            <rect x="2" y="3" width="4" height="18" />
+            <path d="M6 8h14l-4 4h4" />
+            <path d="M6 3h14" />
+            <rect x="10" y="12" width="4" height="9" />
+          </svg></div>
+        <h3>Estructuras Metálicas</h3>
+        <p>Fabricación y montaje de estructuras para naves industriales, almacenes y edificios comerciales.</p>
+        <span class="smore"><svg class="ico-svg" viewBox="0 0 24 24">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+          </svg> Solicitar cotización</span>
+      </a>
+
+      <a class="sc rv d1"
+        href="https://wa.me/51979301131?text=Hola%20RIOS%20STEEL%2C%20me%20interesa%20cotizar%20el%20servicio%20de%20*Drywall*%20para%20mi%20proyecto.%20%C2%BFPodr%C3%ADan%20asesorarme%3F"
+        target="_blank" style="text-decoration:none;color:inherit;display:block;">
+        <span class="hud-tl"></span><span class="hud-tr"></span><span class="hud-bl"></span><span class="hud-br"></span>
+        <div class="snum">02</div>
+        <div class="sico"><svg class="ico-svg" viewBox="0 0 24 24">
+            <polygon points="12 2 2 7 12 12 22 7 12 2" />
+            <polyline points="2 17 12 22 22 17" />
+            <polyline points="2 12 12 17 22 12" />
+          </svg></div>
+        <h3>Drywall</h3>
+        <p>Instalación de tabiques, cielorrasos y acabados de alta calidad para espacios comerciales e industriales.</p>
+        <span class="smore"><svg class="ico-svg" viewBox="0 0 24 24">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+          </svg> Solicitar cotización</span>
+      </a>
+
+      <a class="sc rv d3"
+        href="https://wa.me/51979301131?text=Hola%20RIOS%20STEEL%2C%20me%20interesa%20cotizar%20el%20servicio%20de%20*Fabricaci%C3%B3n%20de%20Muebles*%20para%20mi%20proyecto.%20%C2%BFPodr%C3%ADan%20asesorarme%3F"
+        target="_blank" style="text-decoration:none;color:inherit;display:block;">
+        <span class="hud-tl"></span><span class="hud-tr"></span><span class="hud-bl"></span><span class="hud-br"></span>
+        <div class="snum">03</div>
+        <div class="sico"><svg class="ico-svg" viewBox="0 0 24 24">
+            <path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3" />
+            <path d="M3 11v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H7v-2a2 2 0 0 0-4 0z" />
+            <path d="M5 18v2" />
+            <path d="M19 18v2" />
+          </svg></div>
+        <h3>Fabricación de Muebles</h3>
+        <p>Muebles personalizados con diseño exclusivo y materiales de primera. Únicos para tu espacio.</p>
+        <span class="smore"><svg class="ico-svg" viewBox="0 0 24 24">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+          </svg> Solicitar cotización</span>
+      </a>
+
+      <a class="sc rv"
+        href="https://wa.me/51979301131?text=Hola%20RIOS%20STEEL%2C%20me%20interesa%20cotizar%20el%20servicio%20de%20*Construcci%C3%B3n%20Industrial*%20para%20mi%20proyecto.%20%C2%BFPodr%C3%ADan%20asesorarme%3F"
+        target="_blank" style="text-decoration:none;color:inherit;display:block;">
+        <span class="hud-tl"></span><span class="hud-tr"></span><span class="hud-bl"></span><span class="hud-br"></span>
+        <div class="snum">04</div>
+        <div class="sico"><svg class="ico-svg" viewBox="0 0 24 24">
+            <path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2z" />
+            <path d="M17 18h1" />
+            <path d="M12 18h1" />
+            <path d="M7 18h1" />
+          </svg></div>
+        <h3>Construcción Industrial</h3>
+        <p>Montaje de plantas, almacenes y naves industriales llave en mano con todas las normativas.</p>
+        <span class="smore"><svg class="ico-svg" viewBox="0 0 24 24">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+          </svg> Solicitar cotización</span>
+      </a>
+
+      <a class="sc rv d1"
+        href="https://wa.me/51979301131?text=Hola%20RIOS%20STEEL%2C%20me%20interesa%20cotizar%20el%20servicio%20de%20*Cobertura%20Met%C3%A1lica*%20para%20mi%20proyecto.%20%C2%BFPodr%C3%ADan%20asesorarme%3F"
+        target="_blank" style="text-decoration:none;color:inherit;display:block;">
+        <span class="hud-tl"></span><span class="hud-tr"></span><span class="hud-bl"></span><span class="hud-br"></span>
+        <div class="snum">05</div>
+        <div class="sico"><svg class="ico-svg" viewBox="0 0 24 24">
+            <path
+              d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+          </svg></div>
+        <h3>Cobertura Metálica</h3>
+        <p>Techos y coberturas de acero galvanizado resistentes a la intemperie con impermeabilización.</p>
+        <span class="smore"><svg class="ico-svg" viewBox="0 0 24 24">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+          </svg> Solicitar cotización</span>
+      </a>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" style="background:var(--bd)">
+    <div class="ghead">
+      <div class="ey d rv" style="justify-content:center">03 — Nuestro Trabajo</div>
+      <h2 class="st dk rv d1" style="text-align:center">PROYECTOS <span>REALIZADOS</span></h2>
+      <p class="sd dk rv d2" style="margin:12px auto 0;text-align:center">Más de 300 proyectos entregados. Residencial,
+        comercial, industrial e interiores.</p>
+    </div>
+    <div class="gcats rv">
+      <div class="gcat active">Todos</div>
+      <div class="gcat">Residencial</div>
+      <div class="gcat">Comercial</div>
+      <div class="gcat">Industrial</div>
+      <div class="gcat">Interiores</div>
+    </div>
+    <div class="gmosaic rv d1" id="gmosaic">
+      <!-- Todos: 5 items (Industrial, Comercial, Industrial, Interiores, Residencial) -->
+      <div class="gm gitem" data-cat="Industrial"><img src="Industrial.jpg" alt="Nave Industrial"
+          style="width:100%;height:100%;object-fit:cover;display:block;">
+        <div class="glbl"><span>Industrial</span></div>
+        <div class="gov">
+          <div class="goc">
+            <h4>Nave Industrial</h4>
+            <p>Estructura Metálica</p>
+          </div>
+        </div>
+      </div>
+      <div class="gm gitem" data-cat="Comercial"><img src="drywall.jpg" alt="Centro Comercial"
+          style="width:100%;height:100%;object-fit:cover;display:block;">
+        <div class="glbl"><span>Comercial</span></div>
+        <div class="gov">
+          <div class="goc">
+            <h4>Centro Comercial</h4>
+            <p>Drywall &amp; Acabados</p>
+          </div>
+        </div>
+      </div>
+      <div class="gm gitem" data-cat="Industrial"><img src="cubiertatecho.jpg" alt="Almacén Logístico"
+          style="width:100%;height:100%;object-fit:cover;display:block;">
+        <div class="glbl"><span>Industrial</span></div>
+        <div class="gov">
+          <div class="goc">
+            <h4>Almacén Logístico</h4>
+            <p>Cobertura Metálica</p>
+          </div>
+        </div>
+      </div>
+      <div class="gm gitem" data-cat="Interiores"><img src="interiores.jpg" alt="Diseño de Interior"
+          style="width:100%;height:100%;object-fit:cover;display:block;">
+        <div class="glbl"><span>Interiores</span></div>
+        <div class="gov">
+          <div class="goc">
+            <h4>Diseño de Interior</h4>
+            <p>Muebles &amp; Acabados Premium</p>
+          </div>
+        </div>
+      </div>
+      <div class="gm gitem" data-cat="Residencial"><img src="finalescalera.jpg" alt="Proyecto Residencial"
+          style="width:100%;height:100%;object-fit:cover;display:block;">
+        <div class="glbl"><span>Residencial</span></div>
+        <div class="gov">
+          <div class="goc">
+            <h4>Proyecto Residencial</h4>
+            <p>Barandas &amp; Estructura</p>
+          </div>
+        </div>
+      </div>
+      <!-- Extra Residencial (oculto en Todos, visible solo en Residencial) -->
+      <div class="gm gitem" data-cat="Residencial" style="display:none;"><img src="fabricacionescalera.jpg"
+          alt="Vivienda Unifamiliar" style="width:100%;height:100%;object-fit:cover;display:block;">
+        <div class="glbl"><span>Residencial</span></div>
+        <div class="gov">
+          <div class="goc">
+            <h4>Vivienda Unifamiliar</h4>
+            <p>Cobertura &amp; Techos</p>
+          </div>
+        </div>
+      </div>
+      <div class="gm gitem" data-cat="Residencial" style="display:none;"><img src="disenoescalera.jpg"
+          alt="Casa Moderna" style="width:100%;height:100%;object-fit:cover;display:block;">
+        <div class="glbl"><span>Residencial</span></div>
+        <div class="gov">
+          <div class="goc">
+            <h4>Casa Moderna</h4>
+            <p>Acabados Residenciales</p>
+          </div>
+        </div>
+      </div>
+      <!-- Extra Comercial (oculto en Todos, visible solo en Comercial) -->
+      <div class="gm gitem" data-cat="Comercial" style="display:none;"><img src="comercialdrywall.jpg"
+          alt="Local Comercial" style="width:100%;height:100%;object-fit:cover;display:block;">
+        <div class="glbl"><span>Comercial</span></div>
+        <div class="gov">
+          <div class="goc">
+            <h4>Local Comercial</h4>
+            <p>Señalética &amp; Acabados</p>
+          </div>
+        </div>
+      </div>
+      <div class="gm gitem" data-cat="Comercial" style="display:none;"><img src="drywallcomercial.jpg"
+          alt="Edificio Comercial" style="width:100%;height:100%;object-fit:cover;display:block;">
+        <div class="glbl"><span>Comercial</span></div>
+        <div class="gov">
+          <div class="goc">
+            <h4>Edificio Comercial</h4>
+            <p>Cobertura Metálica</p>
+          </div>
+        </div>
+      </div>
+      <!-- Extra Industrial (oculto en Todos, visible solo en Industrial) -->
+      <div class="gm gitem" data-cat="Industrial" style="display:none;"><img src="techoindustrial.jpg"
+          alt="Planta Industrial" style="width:100%;height:100%;object-fit:cover;display:block;">
+        <div class="glbl"><span>Industrial</span></div>
+        <div class="gov">
+          <div class="goc">
+            <h4>Planta Industrial</h4>
+            <p>Estructuras &amp; Barandas</p>
+          </div>
+        </div>
+      </div>
+      <!-- Extra Interiores (oculto en Todos, visible solo en Interiores) -->
+      <div class="gm gitem" data-cat="Interiores" style="display:none;"><img src="hectorevolver.jpg"
+          alt="Acabados Interiores" style="width:100%;height:100%;object-fit:cover;display:block;">
+        <div class="glbl"><span>Interiores</span></div>
+        <div class="gov">
+          <div class="goc">
+            <h4>Acabados Interiores</h4>
+            <p>Drywall &amp; Pintura</p>
+          </div>
+        </div>
+      </div>
+      <div class="gm gitem" data-cat="Interiores" style="display:none;"><img src="revovlerinterior.jpg"
+          alt="Decoración Corporativa" style="width:100%;height:100%;object-fit:cover;display:block;">
+        <div class="glbl"><span>Interiores</span></div>
+        <div class="gov">
+          <div class="goc">
+            <h4>Decoración Corporativa</h4>
+            <p>Logos &amp; Señalética</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PROCESO -->
+  <section id="proceso">
+    <div class="phead">
+      <div class="ey l rv" style="justify-content:center">04 — Cómo Trabajamos</div>
+      <h2 class="st lt rv d1" style="text-align:center">NUESTRO <span>PROCESO</span></h2>
+      <p class="sd lt rv d2" style="margin:12px auto 0;text-align:center">Desde la primera consulta hasta la entrega, te
+        acompañamos en cada paso.</p>
+    </div>
+    <div class="prow">
+      <div class="ps rv">
+        <div class="pnr">
+          <div class="pn">01</div>
+        </div>
+        <h4>Asesoría</h4>
+        <p>Escuchamos tu idea y evaluamos tu proyecto sin costo ni compromiso.</p>
+      </div>
+      <div class="ps rv d1">
+        <div class="pnr">
+          <div class="pn">02</div>
+        </div>
+        <h4>Diseño</h4>
+        <p>Propuesta 3D y planos personalizados por nuestros ingenieros especializados.</p>
+      </div>
+      <div class="ps rv d2">
+        <div class="pnr">
+          <div class="pn">03</div>
+        </div>
+        <h4>Fabricación</h4>
+        <p>Producimos con precisión y calidad usando materiales certificados de primera.</p>
+      </div>
+      <div class="ps rv d3">
+        <div class="pnr">
+          <div class="pn">04</div>
+        </div>
+        <h4>Instalación</h4>
+        <p>Montaje profesional y entrega final con garantía total incluida.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- POR QUÉ -->
+  <section id="porque" style="background:var(--bm)">
+    <div class="pgrid">
+      <div>
+        <div class="ey d rv">05 — ¿Por qué Elegirnos?</div>
+        <h2 class="st dk rv d1">POR QUÉ <span>RIOS STEEL</span></h2>
+        <p class="sd dk rv d2" style="margin-bottom:28px">Somos tus socios estratégicos. Cada proyecto, una promesa
+          cumplida.</p>
+        <div class="pitems">
+          <div class="pi rv">
+            <div class="piico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <polyline points="20 6 9 17 4 12" />
+              </svg></div>
+            <div>
+              <h4>Materiales de Alta Calidad</h4>
+              <p>Solo insumos certificados de primera línea que garantizan durabilidad.</p>
+            </div>
+          </div>
+          <div class="pi rv d1">
+            <div class="piico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <circle cx="13.5" cy="6.5" r=".5" />
+                <circle cx="17.5" cy="10.5" r=".5" />
+                <circle cx="8.5" cy="7.5" r=".5" />
+                <circle cx="6.5" cy="12.5" r=".5" />
+                <path
+                  d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" />
+              </svg></div>
+            <div>
+              <h4>Diseños Personalizados</h4>
+              <p>Cada proyecto es único, adaptado a tus necesidades, gusto y presupuesto.</p>
+            </div>
+          </div>
+          <div class="pi rv d2">
+            <div class="piico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <line x1="12" y1="1" x2="12" y2="23" />
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+              </svg></div>
+            <div>
+              <h4>Precios Competitivos</h4>
+              <p>Presupuestos transparentes y optimizados sin sacrificar calidad.</p>
+            </div>
+          </div>
+          <div class="pi rv d3">
+            <div class="piico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg></div>
+            <div>
+              <h4>Cumplimiento en Tiempos de Entrega</h4>
+              <p>Tu obra terminada en la fecha pactada, sin excusas.</p>
+            </div>
+          </div>
+          <div class="pi rv">
+            <div class="piico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg></div>
+            <div>
+              <h4>Garantía en Todos Nuestros Trabajos</h4>
+              <p>Soporte técnico post-entrega y garantía estructural total.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pvis rv d2">
+        <div class="pvm">
+          <div class="pvmn">300+</div>
+          <div class="pvml">Proyectos Entregados</div>
+        </div>
+        <div class="pva">
+          <div class="pvan">40+</div>
+          <div class="pval">Empresas Atendidas</div>
+        </div>
+        <div class="pvt"><span class="pvt-i"><svg class="ico-svg" viewBox="0 0 24 24">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+              <path d="M4 22h16" />
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2z" />
+            </svg></span><span class="pvt-t">Calidad<br>Garantizada</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CLIENTES -->
+  <section id="clientes" style="background:var(--ow)">
+    <div class="chead">
+      <div class="ey l rv" style="justify-content:center">06 — Confían en Nosotros</div>
+      <h2 class="st lt rv d1" style="text-align:center">EMPRESAS <span>QUE ATENDEMOS</span></h2>
+      <p class="sd lt rv d2" style="margin:12px auto 0;text-align:center">Más de 40 empresas líderes en distintos
+        sectores han confiado en RIOS STEEL.</p>
+    </div>
+    <div class="tw rv">
+      <div class="tt">
+        <div class="cc">
+          <div class="cci">HT</div>
+          <div>
+            <div class="ccn">Hotel Incaira</div>
+            <div class="ccs">Hotel</div>
+          </div>
+        </div>
+        <div class="cc">
+          <div class="cci">PA</div>
+          <div>
+            <div class="ccn">Plásticos Asociados S.A</div>
+            <div class="ccs">Fábrica</div>
+          </div>
+        </div>
+        <div class="cc">
+          <div class="cci">FE</div>
+          <div>
+            <div class="ccn">FEDIPA</div>
+            <div class="ccs">Federación</div>
+          </div>
+        </div>
+        <div class="cc">
+          <div class="cci">SI</div>
+          <div>
+            <div class="ccn">SISETEC INTEGRAL S.A.C.</div>
+            <div class="ccs">Seguridad</div>
+          </div>
+        </div>
+        <div class="cc">
+          <div class="cci">RE</div>
+          <div>
+            <div class="ccn">REVOLVER</div>
+            <div class="ccs">Tienda</div>
+          </div>
+        </div>
+        <!-- duplicate -->
+        <div class="cc">
+          <div class="cci">HT</div>
+          <div>
+            <div class="ccn">Hotel Incaira</div>
+            <div class="ccs">Hotel</div>
+          </div>
+        </div>
+        <div class="cc">
+          <div class="cci">PA</div>
+          <div>
+            <div class="ccn">Plásticos Asociados S.A</div>
+            <div class="ccs">Fábrica</div>
+          </div>
+        </div>
+        <div class="cc">
+          <div class="cci">FE</div>
+          <div>
+            <div class="ccn">FEDIPA</div>
+            <div class="ccs">Federación</div>
+          </div>
+        </div>
+        <div class="cc">
+          <div class="cci">SI</div>
+          <div>
+            <div class="ccn">SISETEC INTEGRAL S.A.C.</div>
+            <div class="ccs">Seguridad</div>
+          </div>
+        </div>
+        <div class="cc">
+          <div class="cci">RE</div>
+          <div>
+            <div class="ccn">REVOLVER</div>
+            <div class="ccs">Tienda</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <div class="ctop">
+      <div class="ey l rv" style="justify-content:center">07 — Estamos Listos</div>
+      <h2 class="st lt rv d1" style="text-align:center">CONTÁCTANOS <span>HOY</span></h2>
+      <p class="sd lt rv d2" style="margin:12px auto 0;text-align:center">Cuéntanos tu proyecto y recibe asesoría sin
+        compromiso. ¡Hagámoslo Realidad!</p>
+    </div>
+    <div class="cgrid">
+      <div>
+        <div class="citems">
+          <div class="ciitem rv">
+            <div class="ciico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg></div>
+            <div>
+              <div class="cilbl">Dirección</div>
+              <div class="cival">Av. Príncipe De Asturias,<br>Villa El Salvador 15841, Perú</div>
+            </div>
+          </div>
+          <div class="ciitem rv d1">
+            <div class="ciico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8 9.91a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 17z" />
+              </svg></div>
+            <div>
+              <div class="cilbl">Teléfono / WhatsApp</div>
+              <div class="cival"><a href="https://wa.me/51979301131">+51 979 301 131</a></div>
+              <div class="cinote">Lun–Sáb: 8:00am – 6:00pm</div>
+            </div>
+          </div>
+          <div class="ciitem rv d2">
+            <div class="ciico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg></div>
+            <div>
+              <div class="cilbl">Correo Electrónico</div>
+              <div class="cival"><a href="mailto:rios.administracion@gmail.com">rios.administracion@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="ciitem rv d3">
+            <div class="ciico"><svg class="ico-svg" viewBox="0 0 24 24">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg></div>
+            <div>
+              <div class="cilbl">Facebook</div>
+              <div class="cival"><a href="https://www.facebook.com/SeguridadHectorRios" target="_blank">Estructuras
+                  metalicas y Drywall Rios Steel</a></div>
+            </div>
+          </div>
+        </div>
+        <div class="socrow rv" style="margin-top:26px">
+          <div class="socttl">Síguenos en redes sociales</div>
+          <div class="socicons">
+            <a href="https://www.facebook.com/SeguridadHectorRios" target="_blank" class="soci" title="Facebook"><svg
+                width="16" height="16" viewBox="0 0 24 24" fill="#1565c0">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg></a>
+            <a href="https://www.instagram.com/rios_metalservicios" target="_blank" class="soci" title="Instagram"><svg
+                width="16" height="16" viewBox="0 0 24 24" fill="#e1306c">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg></a>
+          </div>
+        </div>
+
+      </div>
+      <div class="rv d1">
+        <div class="mapwrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d974.953179378498!2d-76.9404863812357!3d-12.193143118023913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105b940f7e683d9%3A0x4e5296cc241aeb3c!2sEstructuras%20Met%C3%A1licas%20y%20Drywall%20(RiosStell)!5e0!3m2!1ses-419!2spe!4v1777675525242!5m2!1ses-419!2spe"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="mapbar">
+            <div class="mpin"><svg class="ico-svg" viewBox="0 0 24 24">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg></div>
+            <div class="madr">
+              <strong>RIOS STEEL</strong>
+              <span>Av. Príncipe De Asturias, Villa El Salvador 15841, Lima, Perú</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <section id="ctastrip">
+    <div class="ctai">
+      <div class="ctat">
+        <h2>¿LISTO PARA COMENZAR?</h2>
+        <p>Cuéntanos tu proyecto y recibe asesoría sin compromiso. ¡Construimos Confianza, Levantamos tus Sueños!</p>
+      </div>
+      <div class="ctabtns">
+        <a href="https://wa.me/51979301131?text=Hola%20RIOS%20STEEL%2C%20me%20interesa%20una%20cotización"
+          target="_blank" class="bwhi"><svg class="ico-svg" viewBox="0 0 24 24">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+          </svg> Cotizar por WhatsApp</a>
+        <a href="mailto:rios.administracion@gmail.com" class="bwho"><svg class="ico-svg" viewBox="0 0 24 24">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg> Enviar Correo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="fcols">
+      <div class="fbrand">
+        <a href="#inicio" class="fblogo">
+          <div class="fbe">RS</div>
+          <div class="fbn"><span>RIOS STEEL</span><small>Estructuras Metálicas &amp; Drywall</small></div>
+        </a>
+        <p>Diseñamos, fabricamos y construimos soluciones que transforman espacios. Calidad, seguridad y puntualidad
+          garantizadas.</p>
+        <em>"Tus ideas, en acero y estilo."</em>
+        <div class="fsocs">
+          <a href="https://www.facebook.com/SeguridadHectorRios" target="_blank" class="fsl"><svg class="ico-svg"
+              viewBox="0 0 24 24">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg></a>
+          <a href="https://www.instagram.com/rios_metalservicios" target="_blank" class="fsl"><svg class="ico-svg"
+              viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg></a>
+          <a href="https://wa.me/51979301131" target="_blank" class="fsl"><svg class="ico-svg" viewBox="0 0 24 24">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg></a>
+        </div>
+      </div>
+      <div class="fcol">
+        <h5>Servicios</h5>
+        <ul>
+          <li><a href="#servicios">Estructuras Metálicas</a></li>
+          <li><a href="#servicios">Drywall</a></li>
+          <li><a href="#servicios">Fabricación de Muebles</a></li>
+          <li><a href="#servicios">Construcción Industrial</a></li>
+          <li><a href="#servicios">Cobertura Metálica</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h5>Empresa</h5>
+        <ul>
+          <li><a href="#quienes">Quiénes Somos</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#clientes">Clientes</a></li>
+          <li><a href="#proceso">Nuestro Proceso</a></li>
+          <li><a href="#porque">Por qué Elegirnos</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="https://wa.me/51979301131">+51 979 301 131</a></li>
+          <li><a href="mailto:rios.administracion@gmail.com">rios.administracion@gmail.com</a></li>
+          <li><a href="#">Villa El Salvador, Lima</a></li>
+          <li><a href="#">Lun–Sáb: 8am – 6pm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <p>© 2025 RIOS STEEL. Todos los derechos reservados.</p>
+      <span class="fslogan">Construimos Confianza · Levantamos tus Sueños</span>
+    </div>
+  </footer>
+
+  <script>
+    // Nav adaptive color
+    const nav = document.getElementById('nav');
+    const lightSecs = ['quienes', 'servicios', 'proceso', 'contacto', 'clientes'];
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY + 80;
+      let light = false;
+      lightSecs.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) { const t = el.offsetTop; if (y >= t && y < t + el.offsetHeight) light = true; }
+      });
+      nav.classList.toggle('lnav', light);
+    });
+
+    // Scroll reveal
+    const rvEls = document.querySelectorAll('.rv');
+    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); obs.unobserve(e.target); } }), { threshold: .1 });
+    rvEls.forEach(r => obs.observe(r));
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const t = document.querySelector(a.getAttribute('href'));
+        if (t) { e.preventDefault(); window.scrollTo({ top: t.offsetTop - 68, behavior: 'smooth' }); }
+      });
+    });
+
+    // Gallery filter tabs
+    const gmosaic = document.getElementById('gmosaic');
+    document.querySelectorAll('.gcat').forEach(b => {
+      b.addEventListener('click', () => {
+        document.querySelectorAll('.gcat').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        const cat = b.textContent.trim();
+        const allItems = document.querySelectorAll('#gmosaic .gitem');
+        if (cat === 'Todos') {
+          // Restore original mosaic grid layout
+          gmosaic.classList.remove('gm-cat');
+          allItems.forEach((item, i) => {
+            item.style.display = i < 5 ? '' : 'none';
+            item.style.gridColumn = '';
+            item.style.gridRow = '';
+            item.style.height = '';
+          });
+        } else {
+          // Switch to flat 3-column equal layout
+          gmosaic.classList.add('gm-cat');
+          let count = 0;
+          allItems.forEach(item => {
+            if (item.getAttribute('data-cat') === cat && count < 3) {
+              item.style.display = '';
+              item.style.gridColumn = '';
+              item.style.gridRow = '';
+              item.style.height = '';
+              count++;
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        }
+      });
+    });
+    // Initialize: show Todos (first 5 items)
+    (() => {
+      const allItems = document.querySelectorAll('#gmosaic .gitem');
+      allItems.forEach((item, i) => { item.style.display = i < 5 ? '' : 'none'; });
+    })();
+
+    // Mobile nav
+    let navOpen = false;
+    function toggleNav() {
+      const links = document.getElementById('navlinks');
+      navOpen = !navOpen;
+      links.style.cssText = navOpen
+        ? 'display:flex;flex-direction:column;position:fixed;top:68px;left:0;right:0;background:rgba(10,22,40,.98);padding:22px 5%;gap:18px;border-top:1px solid rgba(176,190,197,.1);z-index:899;'
+        : 'display:none';
+    }
+
+
+
+    // ── Generador de chispas de soldadura en hero ──
+    const sparksWrap = document.getElementById('sparksWrap');
+    if (sparksWrap) {
+      const types = ['or', 'bl', 'wh'];
+      function makeSpark() {
+        const s = document.createElement('div');
+        s.className = 'spark ' + types[Math.floor(Math.random() * 3)];
+        const x = Math.random() * 100;
+        const dr = (Math.random() - .5) * 90;
+        const d = 4 + Math.random() * 5;
+        const dl = Math.random() * 2;
+        s.style.cssText = `left:${x}%;--dr:${dr}px;--d:${d}s;--dl:${dl}s;`;
+        sparksWrap.appendChild(s);
+        setTimeout(() => s.remove(), (d + dl + .5) * 1000);
+      }
+      setInterval(makeSpark, 200);
+      // Crear algunas chispas iniciales de inmediato
+      for (let i = 0; i < 8; i++) setTimeout(makeSpark, i * 150);
+    }
+  </script>
+</body>
+
+</html>
