@@ -2,10 +2,25 @@
 <html lang="es">
 
 <head>
-  <link rel="icon" type="image/png" href="logos.jpg">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RIOS STEEL | Estructuras Metálicas y Drywall</title>
+  <meta name="description"
+    content="Estructuras metálicas, drywall, coberturas, construcción industrial y muebles a medida en Villa El Salvador, Lima. Cotiza por WhatsApp sin compromiso.">
+  <link rel="canonical" href="https://riossteelperu.site/">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <meta name="theme-color" content="#0a1628">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, Facebook) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:url" content="https://riossteelperu.site/">
+  <meta property="og:title" content="RIOS STEEL | Estructuras Metálicas y Drywall">
+  <meta property="og:description" content="Tus ideas, en acero y estilo. Cotiza tu proyecto por WhatsApp sin compromiso.">
+  <meta property="og:image" content="https://riossteelperu.site/portada.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link
     href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700;800&display=swap"
@@ -209,7 +224,11 @@
       display: none;
       flex-direction: column;
       gap: 5px;
-      cursor: default;
+      padding: 12px 8px;
+      margin-right: -8px;
+      background: none;
+      border: 0;
+      cursor: pointer;
     }
 
     .hbg span {
@@ -226,10 +245,11 @@
 
     /* ─── HERO ─── */
     .hero {
+      position: relative;
+      overflow: hidden;
       background: linear-gradient(105deg, rgba(6, 15, 30, 0.92) 0%, rgba(6, 15, 30, 0.75) 35%, rgba(6, 15, 30, 0.35) 100%), url('portada.jpg');
       background-size: cover;
       background-position: center right;
-      /* padding-bottom: 50px; */
     }
 
     .hgrid {
@@ -511,7 +531,7 @@
 
     .scr {
       position: absolute;
-      bottom: 106px;
+      bottom: 14px;
       left: 50%;
       transform: translateX(-50%);
       display: flex;
@@ -754,7 +774,9 @@
       position: absolute;
       bottom: 20px;
       right: 20px;
-      z-index: 999;
+      z-index: 2;
+      background: var(--ba);
+      padding: 12px 16px;
     }
 
     .qbn {
@@ -844,7 +866,7 @@
       overflow: hidden;
       border: 1px solid rgba(21, 101, 192, .06);
       transition: all .35s;
-      cursor: default;
+      cursor: pointer;
     }
 
     .sc::before {
@@ -895,6 +917,7 @@
     }
 
     .sc:hover .sico {
+      color: #fff;
       background: var(--ba);
       border-color: var(--ba);
     }
@@ -968,7 +991,7 @@
       letter-spacing: 2px;
       text-transform: uppercase;
       color: var(--ms);
-      cursor: default;
+      cursor: pointer;
       transition: all .3s;
       clip-path: polygon(6px 0%, 100% 0%, calc(100% - 6px) 100%, 0% 100%);
     }
@@ -1131,7 +1154,7 @@
       font-weight: 700;
       letter-spacing: 2px;
       text-transform: uppercase;
-      color: #8d9ea7;
+      color: #fff;
     }
 
     .goc p {
@@ -1287,6 +1310,7 @@
     }
 
     .piico {
+      color: var(--bl);
       width: 46px;
       height: 46px;
       flex-shrink: 0;
@@ -1301,6 +1325,7 @@
     }
 
     .pi:hover .piico {
+      color: #fff;
       background: var(--ba);
       border-color: var(--ba);
     }
@@ -1427,6 +1452,7 @@
     }
 
     .pvt-i {
+      color: var(--bl);
       font-size: 17px;
     }
 
@@ -1477,7 +1503,7 @@
 
     .tt {
       display: flex;
-      animation: ta 28s linear infinite;
+      animation: ta 56s linear infinite;
       width: max-content;
     }
 
@@ -1577,6 +1603,7 @@
     }
 
     .ciitem:hover .ciico {
+      color: #fff;
       background: var(--ba);
       border-color: var(--ba);
     }
@@ -1734,6 +1761,7 @@
     }
 
     .mpin {
+      color: #fff;
       width: 34px;
       height: 34px;
       background: var(--ba);
@@ -1928,6 +1956,7 @@
     }
 
     .fsl {
+      color: var(--ml);
       width: 32px;
       height: 32px;
       background: rgba(255, 255, 255, .04);
@@ -1965,7 +1994,8 @@
       gap: 8px;
     }
 
-    .fcol ul li a {
+    .fcol ul li a,
+    .fcol ul li span {
       text-decoration: none;
       font-size: 12px;
       color: var(--tx);
@@ -1981,6 +2011,7 @@
       justify-content: space-between;
       align-items: center;
       padding-top: 22px;
+      padding-right: 70px;
       border-top: 1px solid rgba(176, 190, 197, .05);
       flex-wrap: wrap;
       gap: 8px;
@@ -1996,11 +2027,12 @@
       font-family: 'Barlow Condensed', sans-serif;
       letter-spacing: 2px;
       text-transform: uppercase;
-      color: rgba(176, 190, 197, .25);
+      color: var(--tx);
     }
 
     /* ─── FLOAT WA ─── */
     .fwa {
+      color: #fff;
       position: fixed;
       bottom: 26px;
       right: 26px;
@@ -2123,6 +2155,42 @@
     @media(max-width:760px) {
       .nlinks {
         display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 18px;
+        padding: 22px 5%;
+        background: var(--bd);
+        border-top: 1px solid rgba(176, 190, 197, .1);
+      }
+
+      .nlinks.open {
+        display: flex;
+      }
+
+      nav.lnav .nlinks a,
+      nav.lnav .nlinks a:hover {
+        color: #fff;
+      }
+
+      .scr,
+      .hud-data {
+        display: none;
+      }
+
+      .gmosaic.gm-cat {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+      }
+
+      .gmosaic.gm-cat .gitem {
+        height: 260px !important;
+      }
+
+      .ctabtns {
+        justify-content: center;
       }
 
       .hbg {
@@ -2153,63 +2221,47 @@
       .pillars {
         grid-template-columns: 1fr;
       }
+    }
 
+    /* Pantallas táctiles: no hay "hover", se muestra siempre el detalle */
+    @media(hover:none) {
+      .gov,
+      .smore {
+        opacity: 1;
+        transform: none;
+      }
 
+      .gov {
+        padding: 14px;
+      }
 
+      .goc h4 {
+        font-size: 15px;
+        letter-spacing: 1px;
+      }
+
+      .glbl {
+        display: none;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .sparks-wrap {
+        display: none;
+      }
     }
 
     /* ═══════════════════════════════════════════
        ANIMACIONES FUTURISTAS — RIOS STEEL
     ═══════════════════════════════════════════ */
-
-    /* — Cursor personalizado — */
-    @media(min-width:761px) {
-      body {
-        cursor: default;
-      }
-    }
-
-    #cur {
-      position: fixed;
-      top: 0;
-      left: 0;
-      z-index: 99999;
-      pointer-events: none;
-      width: 8px;
-      height: 8px;
-      background: var(--ba);
-      border-radius: 50%;
-      transform: translate(-50%, -50%);
-      transition: width .2s, height .2s, background .2s;
-      mix-blend-mode: difference;
-    }
-
-    #cur.big {
-      width: 40px;
-      height: 40px;
-      background: rgba(21, 101, 192, .25);
-    }
-
-    #curRing {
-      position: fixed;
-      top: 0;
-      left: 0;
-      z-index: 99998;
-      pointer-events: none;
-      width: 30px;
-      height: 30px;
-      border: 1.5px solid rgba(66, 165, 245, .55);
-      border-radius: 50%;
-      transform: translate(-50%, -50%);
-    }
-
-    @media(max-width:760px) {
-
-      #cur,
-      #curRing {
-        display: none;
-      }
-    }
 
     /* — Esquinas HUD en tarjetas de servicio — */
     .hud-tl,
@@ -2385,7 +2437,7 @@
     }
 
     .hud-data.hd2 {
-      bottom: 18%;
+      bottom: 40px;
       left: 5%;
     }
 
@@ -2568,7 +2620,7 @@
       }
 
       100% {
-        transform: scale(1.7);
+        transform: scale(1.3);
         opacity: 0;
       }
     }
@@ -2606,13 +2658,9 @@
 
 <body>
 
-  <!-- Cursores personalizados -->
-  <div id="cur"></div>
-  <div id="curRing"></div>
-
   <!-- FLOAT WA -->
   <a href="https://wa.me/51979301131?text=Hola%20RIOS%20STEEL%2C%20me%20interesa%20una%20cotización" target="_blank"
-    class="fwa">
+    class="fwa" aria-label="Cotizar por WhatsApp">
     <svg class="ico-svg" viewBox="0 0 24 24">
       <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
     </svg><span class="fwat">Cotizar ahora</span>
@@ -2621,7 +2669,7 @@
   <!-- NAV -->
   <nav id="nav">
     <a href="#inicio" class="nlogo">
-      <div class="nemblem"> <img src="logos.jpg" alt="Logo Rios Steel" width="60"> </div>
+      <div class="nemblem"> <img src="favicon.png" alt="Logo Rios Steel" width="60"> </div>
       <div class="ntxt">
         <span class="n1">RIOS STEEL</span>
         <span class="n2">Estructuras Metálicas &amp; Drywall</span>
@@ -2634,7 +2682,8 @@
       <li><a href="#clientes">Clientes</a></li>
       <li><a href="#contacto" class="ncta">Cotizar</a></li>
     </ul>
-    <div class="hbg" onclick="toggleNav()"><span></span><span></span><span></span></div>
+    <button type="button" class="hbg" id="navbtn" aria-label="Menú" aria-controls="navlinks"
+      aria-expanded="false"><span></span><span></span><span></span></button>
   </nav>
 
   <!-- HERO -->
@@ -2675,7 +2724,7 @@
         <div class="hsl">Proyectos<br>Realizados</div>
       </div>
       <div class="hstat">
-        <div class="hsn">+40</div>
+        <div class="hsn">+30</div>
         <div class="hsl">Empresas<br>Atendidas</div>
       </div>
       <div class="hstat">
@@ -2698,7 +2747,7 @@
       <div class="qvis rv">
         <div class="qcard" style="padding:0;overflow:hidden;min-height:320px;">
           <div class="qcard-top"></div>
-          <img src="logos.jpg" alt="Proyecto Rios Steel"
+          <img src="logos.jpg" alt="Logo de RIOS STEEL"
             style="width:100%;height:100%;min-height:320px;object-fit:cover;display:block;position:relative;z-index:1;">
         </div>
         <div class="qbadge">
@@ -2875,15 +2924,15 @@
         comercial, industrial e interiores.</p>
     </div>
     <div class="gcats rv">
-      <div class="gcat active">Todos</div>
-      <div class="gcat">Residencial</div>
-      <div class="gcat">Comercial</div>
-      <div class="gcat">Industrial</div>
-      <div class="gcat">Interiores</div>
+      <button type="button" class="gcat active">Todos</button>
+      <button type="button" class="gcat">Residencial</button>
+      <button type="button" class="gcat">Comercial</button>
+      <button type="button" class="gcat">Industrial</button>
+      <button type="button" class="gcat">Interiores</button>
     </div>
     <div class="gmosaic rv d1" id="gmosaic">
       <!-- Todos: 5 items (Industrial, Comercial, Industrial, Interiores, Residencial) -->
-      <div class="gm gitem" data-cat="Industrial"><img src="Industrial.jpg" alt="Nave Industrial"
+      <div class="gm gitem" data-cat="Industrial"><img src="Industrial.jpg" loading="lazy" alt="Nave Industrial: Estructura Metálica"
           style="width:100%;height:100%;object-fit:cover;display:block;">
         <div class="glbl"><span>Industrial</span></div>
         <div class="gov">
@@ -2893,7 +2942,7 @@
           </div>
         </div>
       </div>
-      <div class="gm gitem" data-cat="Comercial"><img src="drywall.jpg" alt="Centro Comercial"
+      <div class="gm gitem" data-cat="Comercial"><img src="drywall.jpg" loading="lazy" alt="Centro Comercial: Drywall &amp; Acabados"
           style="width:100%;height:100%;object-fit:cover;display:block;">
         <div class="glbl"><span>Comercial</span></div>
         <div class="gov">
@@ -2903,7 +2952,7 @@
           </div>
         </div>
       </div>
-      <div class="gm gitem" data-cat="Industrial"><img src="cubiertatecho.jpg" alt="Almacén Logístico"
+      <div class="gm gitem" data-cat="Industrial"><img src="cubiertatecho.jpg" loading="lazy" alt="Cancha de grass: Cobertura Metálica"
           style="width:100%;height:100%;object-fit:cover;display:block;">
         <div class="glbl"><span>Industrial</span></div>
         <div class="gov">
@@ -2913,7 +2962,7 @@
           </div>
         </div>
       </div>
-      <div class="gm gitem" data-cat="Interiores"><img src="interiores.jpg" alt="Diseño de Interior"
+      <div class="gm gitem" data-cat="Interiores"><img src="interiores.jpg" loading="lazy" alt="Diseño de Interior: Muebles &amp; Acabados Premium"
           style="width:100%;height:100%;object-fit:cover;display:block;">
         <div class="glbl"><span>Interiores</span></div>
         <div class="gov">
@@ -2923,7 +2972,7 @@
           </div>
         </div>
       </div>
-      <div class="gm gitem" data-cat="Residencial"><img src="finalescalera.jpg" alt="Proyecto Residencial"
+      <div class="gm gitem" data-cat="Residencial"><img src="finalescalera.jpg" loading="lazy" alt="Proyecto Residencial: Acabado"
           style="width:100%;height:100%;object-fit:cover;display:block;">
         <div class="glbl"><span>Residencial</span></div>
         <div class="gov">
@@ -2935,7 +2984,7 @@
       </div>
       <!-- Extra Residencial (oculto en Todos, visible solo en Residencial) -->
       <div class="gm gitem" data-cat="Residencial" style="display:none;"><img src="fabricacionescalera.jpg"
-          alt="Vivienda Unifamiliar" style="width:100%;height:100%;object-fit:cover;display:block;">
+          loading="lazy" alt="Proyecto Residencial: Instalación" style="width:100%;height:100%;object-fit:cover;display:block;">
         <div class="glbl"><span>Residencial</span></div>
         <div class="gov">
           <div class="goc">
@@ -2945,7 +2994,7 @@
         </div>
       </div>
       <div class="gm gitem" data-cat="Residencial" style="display:none;"><img src="disenoescalera.jpg"
-          alt="Casa Moderna" style="width:100%;height:100%;object-fit:cover;display:block;">
+          loading="lazy" alt="Proyecto Residencial: Diseño" style="width:100%;height:100%;object-fit:cover;display:block;">
         <div class="glbl"><span>Residencial</span></div>
         <div class="gov">
           <div class="goc">
@@ -2956,7 +3005,7 @@
       </div>
       <!-- Extra Comercial (oculto en Todos, visible solo en Comercial) -->
       <div class="gm gitem" data-cat="Comercial" style="display:none;"><img src="comercialdrywall.jpg"
-          alt="Local Comercial" style="width:100%;height:100%;object-fit:cover;display:block;">
+          loading="lazy" alt="Local Comercial: Acabados" style="width:100%;height:100%;object-fit:cover;display:block;">
         <div class="glbl"><span>Comercial</span></div>
         <div class="gov">
           <div class="goc">
@@ -2966,7 +3015,7 @@
         </div>
       </div>
       <div class="gm gitem" data-cat="Comercial" style="display:none;"><img src="drywallcomercial.jpg"
-          alt="Edificio Comercial" style="width:100%;height:100%;object-fit:cover;display:block;">
+          loading="lazy" alt="Local Comercial: Obra en proceso" style="width:100%;height:100%;object-fit:cover;display:block;">
         <div class="glbl"><span>Comercial</span></div>
         <div class="gov">
           <div class="goc">
@@ -2977,7 +3026,7 @@
       </div>
       <!-- Extra Industrial (oculto en Todos, visible solo en Industrial) -->
       <div class="gm gitem" data-cat="Industrial" style="display:none;"><img src="techoindustrial.jpg"
-          alt="Planta Industrial" style="width:100%;height:100%;object-fit:cover;display:block;">
+          loading="lazy" alt="Planta Industrial: Cobertura metálica" style="width:100%;height:100%;object-fit:cover;display:block;">
         <div class="glbl"><span>Industrial</span></div>
         <div class="gov">
           <div class="goc">
@@ -2988,7 +3037,7 @@
       </div>
       <!-- Extra Interiores (oculto en Todos, visible solo en Interiores) -->
       <div class="gm gitem" data-cat="Interiores" style="display:none;"><img src="hectorevolver.jpg"
-          alt="Acabados Interiores" style="width:100%;height:100%;object-fit:cover;display:block;">
+          loading="lazy" alt="Presentación de muebles: Instalación" style="width:100%;height:100%;object-fit:cover;display:block;">
         <div class="glbl"><span>Interiores</span></div>
         <div class="gov">
           <div class="goc">
@@ -2998,7 +3047,7 @@
         </div>
       </div>
       <div class="gm gitem" data-cat="Interiores" style="display:none;"><img src="revovlerinterior.jpg"
-          alt="Decoración Corporativa" style="width:100%;height:100%;object-fit:cover;display:block;">
+          loading="lazy" alt="Armado de muebles: Fabricación" style="width:100%;height:100%;object-fit:cover;display:block;">
         <div class="glbl"><span>Interiores</span></div>
         <div class="gov">
           <div class="goc">
@@ -3123,7 +3172,7 @@
           <div class="pvml">Proyectos Entregados</div>
         </div>
         <div class="pva">
-          <div class="pvan">40+</div>
+          <div class="pvan">30+</div>
           <div class="pval">Empresas Atendidas</div>
         </div>
         <div class="pvt"><span class="pvt-i"><svg class="ico-svg" viewBox="0 0 24 24">
@@ -3145,7 +3194,7 @@
     <div class="chead">
       <div class="ey l rv" style="justify-content:center">06 — Confían en Nosotros</div>
       <h2 class="st lt rv d1" style="text-align:center">EMPRESAS <span>QUE ATENDEMOS</span></h2>
-      <p class="sd lt rv d2" style="margin:12px auto 0;text-align:center">Más de 40 empresas líderes en distintos
+      <p class="sd lt rv d2" style="margin:12px auto 0;text-align:center">Más de 30 empresas líderes en distintos
         sectores han confiado en RIOS STEEL.</p>
     </div>
     <div class="tw rv">
@@ -3276,7 +3325,7 @@
             <div>
               <div class="cilbl">Facebook</div>
               <div class="cival"><a href="https://www.facebook.com/SeguridadHectorRios" target="_blank">Estructuras
-                  metalicas y Drywall Rios Steel</a></div>
+                  Metálicas y Drywall Rios Steel</a></div>
             </div>
           </div>
         </div>
@@ -3301,7 +3350,7 @@
         <div class="mapwrap">
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d974.953179378498!2d-76.9404863812357!3d-12.193143118023913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105b940f7e683d9%3A0x4e5296cc241aeb3c!2sEstructuras%20Met%C3%A1licas%20y%20Drywall%20(RiosStell)!5e0!3m2!1ses-419!2spe!4v1777675525242!5m2!1ses-419!2spe"
-            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            title="Ubicación de RIOS STEEL en Google Maps" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"></iframe>
           <div class="mapbar">
             <div class="mpin"><svg class="ico-svg" viewBox="0 0 24 24">
@@ -3350,17 +3399,17 @@
           garantizadas.</p>
         <em>"Tus ideas, en acero y estilo."</em>
         <div class="fsocs">
-          <a href="https://www.facebook.com/SeguridadHectorRios" target="_blank" class="fsl"><svg class="ico-svg"
+          <a href="https://www.facebook.com/SeguridadHectorRios" target="_blank" class="fsl" aria-label="Facebook"><svg class="ico-svg"
               viewBox="0 0 24 24">
               <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
             </svg></a>
-          <a href="https://www.instagram.com/rios_metalservicios" target="_blank" class="fsl"><svg class="ico-svg"
+          <a href="https://www.instagram.com/rios_metalservicios" target="_blank" class="fsl" aria-label="Instagram"><svg class="ico-svg"
               viewBox="0 0 24 24">
               <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
               <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
               <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
             </svg></a>
-          <a href="https://wa.me/51979301131" target="_blank" class="fsl"><svg class="ico-svg" viewBox="0 0 24 24">
+          <a href="https://wa.me/51979301131" target="_blank" class="fsl" aria-label="WhatsApp"><svg class="ico-svg" viewBox="0 0 24 24">
               <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
             </svg></a>
         </div>
@@ -3390,13 +3439,13 @@
         <ul>
           <li><a href="https://wa.me/51979301131">+51 979 301 131</a></li>
           <li><a href="mailto:rios.administracion@gmail.com">rios.administracion@gmail.com</a></li>
-          <li><a href="#">Villa El Salvador, Lima</a></li>
-          <li><a href="#">Lun–Sáb: 8am – 6pm</a></li>
+          <li><a href="#contacto">Villa El Salvador, Lima</a></li>
+          <li><span>Lun–Sáb: 8am – 6pm</span></li>
         </ul>
       </div>
     </div>
     <div class="fbot">
-      <p>© 2025 RIOS STEEL. Todos los derechos reservados.</p>
+      <p>© <span id="anio">2026</span> RIOS STEEL. Todos los derechos reservados.</p>
       <span class="fslogan">Construimos Confianza · Levantamos tus Sueños</span>
     </div>
   </footer>
@@ -3423,7 +3472,7 @@
     // Smooth scroll
     document.querySelectorAll('a[href^="#"]').forEach(a => {
       a.addEventListener('click', e => {
-        const t = document.querySelector(a.getAttribute('href'));
+        const t = document.getElementById(a.getAttribute('href').slice(1));
         if (t) { e.preventDefault(); window.scrollTo({ top: t.offsetTop - 68, behavior: 'smooth' }); }
       });
     });
@@ -3470,16 +3519,21 @@
     })();
 
     // Mobile nav
-    let navOpen = false;
-    function toggleNav() {
-      const links = document.getElementById('navlinks');
-      navOpen = !navOpen;
-      links.style.cssText = navOpen
-        ? 'display:flex;flex-direction:column;position:fixed;top:68px;left:0;right:0;background:rgba(10,22,40,.98);padding:22px 5%;gap:18px;border-top:1px solid rgba(176,190,197,.1);z-index:899;'
-        : 'display:none';
+    const navLinks = document.getElementById('navlinks');
+    const navBtn = document.getElementById('navbtn');
+    function setNav(open) {
+      navLinks.classList.toggle('open', open);
+      navBtn.setAttribute('aria-expanded', open);
     }
+    navBtn.addEventListener('click', () => setNav(!navLinks.classList.contains('open')));
+    navLinks.addEventListener('click', e => { if (e.target.closest('a')) setNav(false); });
 
+    // Año actual en el pie de página
+    document.getElementById('anio').textContent = new Date().getFullYear();
 
+    // Clientes: repetir la lista para que no quede un hueco en pantallas anchas
+    const track = document.querySelector('.tt');
+    track.innerHTML += track.innerHTML;
 
     // ── Generador de chispas de soldadura en hero ──
     const sparksWrap = document.getElementById('sparksWrap');
